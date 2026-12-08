@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIPI</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1f5a3f">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1f5a3f;color:#fff;font:17px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px;border-radius:26px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+a.btn{display:inline-block;margin-top:18px;background:#fff;color:#1f5a3f;font-weight:700;padding:14px 24px;border-radius:12px;text-decoration:none}
+p{max-width:34em;margin:12px auto}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="LIPI">
+  <h1>LIPI weekmenu en boodschappen</h1>
+  <p id="uitleg">Tik in Chrome op ⋮ en kies <b>App installeren</b> (of <b>Toevoegen aan startscherm</b>). Daarna opent het LIPI-icoon meteen je app.</p>
+  <a class="btn" href="https://claude.ai/artifact/RSAQvMbiJnGJbK4tKiszkx">Open LIPI</a>
+</main>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+const app=matchMedia('(display-mode: standalone)').matches||new URLSearchParams(location.search).has('app');
+if(app){document.getElementById('uitleg').textContent='LIPI wordt geopend…';location.replace('https://claude.ai/artifact/RSAQvMbiJnGJbK4tKiszkx')}
+</script>
+</body>
+</html>
