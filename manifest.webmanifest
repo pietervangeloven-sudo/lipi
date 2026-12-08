@@ -1,6 +1,6 @@
 {
-  "name": "LIPI weekmenu en boodschappen",
-  "short_name": "LIPI",
+  "name": "LIPI FOOD",
+  "short_name": "LIPI FOOD",
   "start_url": "./?app=1",
   "scope": "./",
   "display": "standalone",
